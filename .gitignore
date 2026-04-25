@@ -1,0 +1,15 @@
+# Belt-and-suspenders: scripts intentionally write secrets to ~/authenticator-migration,
+# but block these names here too in case anything ever lands locally.
+keys.json
+*.keys.json
+otpauth.txt
+otpauth*.txt
+qrcodes.html
+qrcodes*.html
+*.svg
+
+# One-off draft of the upstream issue comment — not part of the toolkit.
+ISSUE_445_COMMENT.md
+
+# macOS detritus
+.DS_Store
